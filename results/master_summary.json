@@ -1,0 +1,223 @@
+{
+  "phase1_qwen_r8": {
+    "teacher": "Qwen2.5-1.5B-Instruct + LoRA",
+    "dataset": "R8",
+    "seeds": [
+      {
+        "seed": 42,
+        "accuracy": 94.74645957058017
+      },
+      {
+        "seed": 123,
+        "accuracy": 94.70077661032434
+      },
+      {
+        "seed": 456,
+        "accuracy": 94.24394700776611
+      },
+      {
+        "seed": 789,
+        "accuracy": 94.24394700776611
+      },
+      {
+        "seed": 1337,
+        "accuracy": 94.70077661032434
+      }
+    ],
+    "mean": 94.5271813613522,
+    "std": 0.2592281582295242,
+    "median": 94.70077661032434
+  },
+  "phase4_three_teacher_r8": {
+    "qwen2p5_1p5b_causal": {
+      "mean": 94.5271813613522,
+      "std": 0.2592281582295242,
+      "n": 5
+    },
+    "bert_base_bidirectional": {
+      "mean": 94.29876656007309,
+      "std": 0.4241386711168612,
+      "n": 5
+    },
+    "deberta_v3_base_bidirectional": {
+      "mean": 93.82366377341252,
+      "std": 0.35000422675884735,
+      "n": 5
+    },
+    "pairwise_wilcoxon": [
+      {
+        "a": "Qwen2.5-1.5B-Instruct (causal)",
+        "b": "BERT-base-uncased (bidirectional)",
+        "statistic": 3.0,
+        "p_value": 0.3125,
+        "significant_005": false,
+        "significant_001": false,
+        "n_pairs": 5,
+        "mean_diff": 0.3471904979442684,
+        "alternative": "two-sided",
+        "common_seeds": [
+          42,
+          123,
+          456,
+          789,
+          1337
+        ],
+        "p_value_bonferroni": 0.9375
+      },
+      {
+        "a": "Qwen2.5-1.5B-Instruct (causal)",
+        "b": "DeBERTa-v3-base (bidirectional)",
+        "statistic": 1.0,
+        "p_value": 0.125,
+        "significant_005": false,
+        "significant_001": false,
+        "n_pairs": 5,
+        "mean_diff": 0.7035175879396973,
+        "alternative": "two-sided",
+        "common_seeds": [
+          42,
+          123,
+          456,
+          789,
+          1337
+        ],
+        "p_value_bonferroni": 0.375
+      },
+      {
+        "a": "BERT-base-uncased (bidirectional)",
+        "b": "DeBERTa-v3-base (bidirectional)",
+        "statistic": 1.5,
+        "p_value": 0.1875,
+        "significant_005": false,
+        "significant_001": false,
+        "n_pairs": 5,
+        "mean_diff": 0.356327089995429,
+        "alternative": "two-sided",
+        "common_seeds": [
+          42,
+          123,
+          456,
+          789,
+          1337
+        ],
+        "p_value_bonferroni": 0.5625
+      }
+    ],
+    "graph_stats": {
+      "Qwen2.5-1.5B-Instruct (causal)": {
+        "avg_in_degree_mean": 1.950123756659055,
+        "avg_out_degree_mean": 1.950123756659055,
+        "edge_symmetry_mean": 0.0,
+        "diameter_mean": 62.535,
+        "diameter_max": 127,
+        "nodes_mean": 63.535,
+        "n_docs": 1000
+      },
+      "BERT-base-uncased (bidirectional)": {
+        "avg_in_degree_mean": 6.951586206423207,
+        "avg_out_degree_mean": 6.951586206423207,
+        "edge_symmetry_mean": 0.4618023495377815,
+        "diameter_mean": 12.397,
+        "diameter_max": 75,
+        "nodes_mean": 74.514,
+        "n_docs": 1000
+      },
+      "DeBERTa-v3-base (bidirectional)": {
+        "avg_in_degree_mean": 6.94925489211626,
+        "avg_out_degree_mean": 6.94925489211626,
+        "edge_symmetry_mean": 0.7217786689733965,
+        "diameter_mean": 20.83,
+        "diameter_max": 113,
+        "nodes_mean": 72.121,
+        "n_docs": 1000
+      }
+    }
+  },
+  "phase5_qwen_r52": {
+    "teacher": "Qwen2.5-1.5B-Instruct + LoRA",
+    "dataset": "R52",
+    "seeds": [
+      {
+        "seed": 42,
+        "accuracy": 88.47352024922118
+      },
+      {
+        "seed": 123,
+        "accuracy": 87.4221183800623
+      },
+      {
+        "seed": 456,
+        "accuracy": 88.35669781931465
+      },
+      {
+        "seed": 789,
+        "accuracy": 87.61682242990653
+      },
+      {
+        "seed": 1337,
+        "accuracy": 86.99376947040498
+      }
+    ],
+    "mean": 87.77258566978193,
+    "std": 0.6297103438004777
+  },
+  "phase2_layer_sweep_r8": {
+    "early": {
+      "seeds": [
+        {
+          "seed": 42,
+          "accuracy": 94.88350845134764
+        },
+        {
+          "seed": 123,
+          "accuracy": 94.792142530836
+        },
+        {
+          "seed": 456,
+          "accuracy": 94.47236180904522
+        }
+      ],
+      "mean": 94.71600426374296,
+      "std": 0.21588924743045038,
+      "n_seeds": 3
+    },
+    "midlate": {
+      "seeds": [
+        {
+          "seed": 42,
+          "accuracy": 94.51804476930104
+        },
+        {
+          "seed": 123,
+          "accuracy": 94.56372772955687
+        },
+        {
+          "seed": 456,
+          "accuracy": 94.47236180904522
+        }
+      ],
+      "mean": 94.51804476930106,
+      "std": 0.04568296025582441,
+      "n_seeds": 3
+    },
+    "late": {
+      "seeds": [
+        {
+          "seed": 42,
+          "accuracy": 94.56372772955687
+        },
+        {
+          "seed": 123,
+          "accuracy": 94.19826404751028
+        },
+        {
+          "seed": 456,
+          "accuracy": 94.65509365006852
+        }
+      ],
+      "mean": 94.47236180904524,
+      "std": 0.24173150398031804,
+      "n_seeds": 3
+    }
+  }
+}

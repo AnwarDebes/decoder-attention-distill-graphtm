@@ -1,0 +1,26 @@
+# Phase 4: causal vs. bidirectional teacher ablation on R8.
+# Teacher set: BERT-base (control), Qwen2.5-1.5B (causal), DeBERTa-v3-base (control).
+experiment_name: phase4_causal_vs_bi
+dataset: R8
+seed: 42
+
+teacher_model: bert-base-uncased
+teacher_path: null
+load_in_4bit: false   # encoders do not use 4-bit
+
+top_k: 5
+layers: null
+max_len: 256
+extract_batch_size: 16
+vocab_size: 5000
+
+clauses: 10000
+T: 5000
+s: 10.0
+depth: 2
+hv_size: 1024
+hv_bits: 4
+message_size: 512
+message_bits: 4
+max_included_literals: 32
+epochs: 30

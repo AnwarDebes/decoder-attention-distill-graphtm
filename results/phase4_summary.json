@@ -1,0 +1,174 @@
+{
+  "teachers": {
+    "Qwen2.5-1.5B-Instruct (causal)": {
+      "n_seeds": 5,
+      "mean": 94.5271813613522,
+      "std": 0.2592281582295242,
+      "median": 94.70077661032434,
+      "seeds": [
+        {
+          "seed": 42,
+          "accuracy": 94.74645957058017
+        },
+        {
+          "seed": 123,
+          "accuracy": 94.70077661032434
+        },
+        {
+          "seed": 456,
+          "accuracy": 94.24394700776611
+        },
+        {
+          "seed": 789,
+          "accuracy": 94.24394700776611
+        },
+        {
+          "seed": 1337,
+          "accuracy": 94.70077661032434
+        }
+      ],
+      "graph_stats": {
+        "avg_in_degree_mean": 1.950123756659055,
+        "avg_out_degree_mean": 1.950123756659055,
+        "edge_symmetry_mean": 0.0,
+        "diameter_mean": 62.535,
+        "diameter_max": 127,
+        "nodes_mean": 63.535,
+        "n_docs": 1000
+      }
+    },
+    "BERT-base-uncased (bidirectional)": {
+      "n_seeds": 5,
+      "mean": 94.17999086340794,
+      "std": 0.34277444462867,
+      "median": 94.15258108725445,
+      "seeds": [
+        {
+          "seed": 42,
+          "accuracy": 94.15258108725445
+        },
+        {
+          "seed": 123,
+          "accuracy": 93.74143444495203
+        },
+        {
+          "seed": 456,
+          "accuracy": 94.33531292827774
+        },
+        {
+          "seed": 789,
+          "accuracy": 94.65509365006852
+        },
+        {
+          "seed": 1337,
+          "accuracy": 94.01553220648698
+        }
+      ],
+      "graph_stats": {
+        "avg_in_degree_mean": 6.951586206423207,
+        "avg_out_degree_mean": 6.951586206423207,
+        "edge_symmetry_mean": 0.4618023495377815,
+        "diameter_mean": 12.397,
+        "diameter_max": 75,
+        "nodes_mean": 74.514,
+        "n_docs": 1000
+      }
+    },
+    "DeBERTa-v3-base (bidirectional)": {
+      "n_seeds": 5,
+      "mean": 93.82366377341252,
+      "std": 0.35000422675884735,
+      "median": 93.60438556418455,
+      "seeds": [
+        {
+          "seed": 42,
+          "accuracy": 93.60438556418455
+        },
+        {
+          "seed": 123,
+          "accuracy": 94.10689812699863
+        },
+        {
+          "seed": 456,
+          "accuracy": 93.60438556418455
+        },
+        {
+          "seed": 789,
+          "accuracy": 94.28962996802193
+        },
+        {
+          "seed": 1337,
+          "accuracy": 93.51301964367292
+        }
+      ],
+      "graph_stats": {
+        "avg_in_degree_mean": 6.94925489211626,
+        "avg_out_degree_mean": 6.94925489211626,
+        "edge_symmetry_mean": 0.7217786689733965,
+        "diameter_mean": 20.83,
+        "diameter_max": 113,
+        "nodes_mean": 72.121,
+        "n_docs": 1000
+      }
+    }
+  },
+  "pairwise_wilcoxon": [
+    {
+      "a": "Qwen2.5-1.5B-Instruct (causal)",
+      "b": "BERT-base-uncased (bidirectional)",
+      "statistic": 3.0,
+      "p_value": 0.3125,
+      "significant_005": false,
+      "significant_001": false,
+      "n_pairs": 5,
+      "mean_diff": 0.3471904979442684,
+      "alternative": "two-sided",
+      "common_seeds": [
+        42,
+        123,
+        456,
+        789,
+        1337
+      ],
+      "p_value_bonferroni": 0.9375
+    },
+    {
+      "a": "Qwen2.5-1.5B-Instruct (causal)",
+      "b": "DeBERTa-v3-base (bidirectional)",
+      "statistic": 1.0,
+      "p_value": 0.125,
+      "significant_005": false,
+      "significant_001": false,
+      "n_pairs": 5,
+      "mean_diff": 0.7035175879396973,
+      "alternative": "two-sided",
+      "common_seeds": [
+        42,
+        123,
+        456,
+        789,
+        1337
+      ],
+      "p_value_bonferroni": 0.375
+    },
+    {
+      "a": "BERT-base-uncased (bidirectional)",
+      "b": "DeBERTa-v3-base (bidirectional)",
+      "statistic": 1.5,
+      "p_value": 0.1875,
+      "significant_005": false,
+      "significant_001": false,
+      "n_pairs": 5,
+      "mean_diff": 0.356327089995429,
+      "alternative": "two-sided",
+      "common_seeds": [
+        42,
+        123,
+        456,
+        789,
+        1337
+      ],
+      "p_value_bonferroni": 0.5625
+    }
+  ]
+}

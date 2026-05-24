@@ -1,0 +1,29 @@
+# Phase 1: baseline transfer (Qwen2.5-1.5B-Instruct on R8).
+experiment_name: phase1_qwen1p5b_r8
+dataset: R8
+seed: 42
+
+# Teacher
+teacher_model: Qwen/Qwen2.5-1.5B-Instruct
+# teacher_path null = resolve to $QWEN_TEACHER_DIR/qwen2p5_1p5b_instruct_r8/seed_<seed>/
+teacher_path: null
+load_in_4bit: true
+
+# Attention extraction
+top_k: 5
+layers: null   # use teacher._default_layers() => mid-late
+max_len: 128
+extract_batch_size: 16
+vocab_size: 5000
+
+# GraphTM
+clauses: 10000
+T: 5000
+s: 10.0
+depth: 2
+hv_size: 1024
+hv_bits: 4
+message_size: 512
+message_bits: 4
+max_included_literals: 32
+epochs: 30

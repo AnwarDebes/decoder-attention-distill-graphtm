@@ -1,0 +1,25 @@
+# Phase 5 R52: same hyperparameters as Phase 1, dataset swapped.
+experiment_name: phase5_qwen1p5b_r52
+dataset: R52
+seed: 42
+
+teacher_model: Qwen/Qwen2.5-1.5B-Instruct
+teacher_path: null
+load_in_4bit: false
+
+top_k: 5
+layers: null
+max_len: 128
+extract_batch_size: 16
+vocab_size: 5000
+
+clauses: 10000
+T: 5000
+s: 10.0
+depth: 2
+hv_size: 1024
+hv_bits: 4
+message_size: 512
+message_bits: 4
+max_included_literals: 32
+epochs: 30

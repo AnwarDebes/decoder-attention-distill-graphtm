@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+
+# Secrets
+.env
+*.env
+!.env.example
+
+# Large local artifacts (teacher checkpoints, adapter weights, GraphTM state)
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+adapter_model/
+checkpoints/
+
+# Experiment outputs: per-seed dirs are large (cached extraction
+# pickles, trainer state, resolved configs with absolute paths).
+# The aggregated 5-seed / master summaries at results/*.json are
+# tracked.
+results/*/seed_*/
+experiments/*/seed_*/
+*.pkl
+*.parquet
+!experiments/*/.gitkeep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

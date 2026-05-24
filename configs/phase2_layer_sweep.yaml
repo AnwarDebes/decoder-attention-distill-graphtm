@@ -1,0 +1,4 @@
+# Phase 2 inherits Phase 1 defaults; the sweep script overrides
+# layers and top_k per cell.
+extends: phase1_qwen_r8.yaml
+epochs: 30   # shorter per-cell to amortise across the sweep

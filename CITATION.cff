@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Decoder-Only LM Attention Distillation into Graph Tsetlin Machines"
+type: software
+authors:
+  - family-names: Anwar
+    affiliation: "University of Agder (UiA)"
+abstract: "Distilling attention edges from decoder-only language models into a Graph Tsetlin Machine for interpretable text classification."
+date-released: 2026-05-23
+license: MIT
